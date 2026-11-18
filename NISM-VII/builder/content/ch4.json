@@ -588,6 +588,10 @@
     {
      "type": "trap",
      "text": "Circuit breakers are <b>index</b>-based (Sensex or Nifty 50, whichever is breached first). Stock-level limits are price bands, a different tool."
+    },
+    {
+     "type": "trap",
+     "text": "Exchange websites usually show these breaks as a shorter halt followed by a 15-minute pre-open call auction (for example 45 + 15 minutes for a 10% move before 1 p.m.). The totals match the table above, which is the one to learn for the exam."
     }
    ]
   },
@@ -1435,6 +1439,10 @@
        "text": "By the <b>15th</b> of each month, the CC fixes next month's MRC and reviews contributions."
       }
      ]
+    },
+    {
+     "type": "trap",
+     "text": "Fair quantum of the Core SGF corpus: the CC considers <b>three</b> factors: its risk management system, current and projected volumes, and members' default track record. <b>Net worth of the trading members is not one of them</b>, even though some question banks include it."
     }
    ]
   },
@@ -2954,6 +2962,301 @@
    "why": "Derivatives segment: lower of 2× primary contribution or 20% of Core SGF on the date of default. Equity/debt segments use 10% instead of 20%.",
    "ref": "4.3.3",
    "level": "hard"
+  },
+  {
+   "q": "Mean impact cost of a scrip is calculated from how many random order book snapshots taken daily over the previous six months?",
+   "options": [
+    "Two",
+    "Three",
+    "Four",
+    "Six"
+   ],
+   "answer": 2,
+   "why": "Four random snapshots a day, in fixed ten-minute windows, over the previous six months, on both buy and sell sides, for a hypothetical order of ₹1 lakh.",
+   "ref": "4.1.1.1",
+   "level": "hard"
+  },
+  {
+   "q": "To verify upfront margin collection, clearing corporations must send TMs/CMs snapshots of client-wise margin requirement at least how many times a day?",
+   "options": [
+    "Four",
+    "Two",
+    "Six",
+    "Once, at end of day"
+   ],
+   "answer": 0,
+   "why": "A minimum of four snapshots a day, randomly taken in pre-defined time windows; the CC may send more.",
+   "ref": "4.1.4",
+   "level": "medium"
+  },
+  {
+   "q": "For margin purposes, a Liquid (Group I) security is one traded on at least 80% of days in the previous six months, with an impact cost of:",
+   "options": [
+    "Less than or equal to 0.5%",
+    "Less than or equal to 1%",
+    "Less than or equal to 1.5%",
+    "More than 1%"
+   ],
+   "answer": 1,
+   "why": "Group I: traded on 80%+ of days with impact cost up to 1%. Group II: traded on 80%+ of days with impact cost above 1%. Group III: traded on fewer than 80% of days.",
+   "ref": "4.1.1.1",
+   "level": "medium"
+  },
+  {
+   "q": "A security is classified as Illiquid (Group III) when, over the previous six months, it traded on:",
+   "options": [
+    "Less than 50% of the days",
+    "Less than 60% of the days",
+    "Less than 75% of the days",
+    "Less than 80% of the days"
+   ],
+   "answer": 3,
+   "why": "Below 80% trading frequency means Group III. All SME securities are also Group III.",
+   "ref": "4.1.1.1",
+   "level": "medium"
+  },
+  {
+   "q": "For a security listed for less than six months, trading frequency and impact cost are computed using:",
+   "options": [
+    "The last one month's trading history",
+    "The entire trading history of the scrip",
+    "The last trading session only",
+    "The data of its sector index"
+   ],
+   "answer": 1,
+   "why": "Its entire trading history is used. A brand-new listing is first grouped by market capitalisation until the next monthly review.",
+   "ref": "4.1.1.1",
+   "level": "medium"
+  },
+  {
+   "q": "Scrip sigma means the volatility of the security computed as at the end of the previous trading day.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "why": "True. It uses the exponentially weighted moving average method on daily returns, as in the derivatives market.",
+   "ref": "4.1.1.1",
+   "level": "easy"
+  },
+  {
+   "q": "In the cash segment, Extreme Loss Margin is collected on the member's:",
+   "options": [
+    "Net open position across all settlements",
+    "Gross open position",
+    "Proprietary position only",
+    "Client positions only"
+   ],
+   "answer": 1,
+   "why": "Like VaR margin, ELM is collected on the gross open position, with no netting across different settlements, and released on completion of pay-in.",
+   "ref": "4.1.1.1",
+   "level": "medium"
+  },
+  {
+   "q": "In the cash segment, what happens to the VaR margin collected on a position once pay-in is completed?",
+   "options": [
+    "It is carried forward to the next settlement",
+    "It is transferred to the Core SGF",
+    "It is released along with the pay-in, including early pay-in",
+    "It is refunded only at month end"
+   ],
+   "answer": 2,
+   "why": "VaR margin is collected upfront on the gross open position and released along with the pay-in, including early pay-in of securities.",
+   "ref": "4.1.1.1",
+   "level": "easy"
+  },
+  {
+   "q": "(A) MTM margin is released along with the pay-in. (B) MTM loss is calculated by marking each transaction in a security to its closing price at the end of trading. (C) MTM margin is collected or adjusted against the cash/cash equivalent component of liquid assets. Which are correct?",
+   "options": [
+    "Only A and B are correct",
+    "Only A and C are correct",
+    "Only B and C are correct",
+    "All A, B and C are correct"
+   ],
+   "answer": 3,
+   "why": "All three are in the workbook. MTM is grossed across clients (one client's loss is not set off against another's profit) and collected before trading starts the next day.",
+   "ref": "4.1.1.1",
+   "level": "hard"
+  },
+  {
+   "q": "(A) VaR margin and ELM are collected upfront. (B) Securities are classified into three groups for margin purposes. (C) In the cash segment, VaR margin aims to cover the largest loss on 99.9% of days. Which are true?",
+   "options": [
+    "All A, B and C are true",
+    "Only A and B are true",
+    "Only B and C are true",
+    "Only A and C are true"
+   ],
+   "answer": 0,
+   "why": "All three match the workbook. Note the cash-segment VaR is 99.9%, while SPAN for derivatives is based on 99% VaR.",
+   "ref": "4.1.1.1",
+   "level": "hard"
+  },
+  {
+   "q": "Dynamic price bands at 10% of the previous day's closing price apply to:",
+   "options": [
+    "Index futures only",
+    "Stock futures only",
+    "Stocks with derivatives, index futures and stock futures",
+    "All scrips listed on the exchange"
+   ],
+   "answer": 2,
+   "why": "For scrips in the derivatives segment, exchanges set dynamic price bands at 10% for stocks on which derivatives are available, index futures and stock futures, with tiered flexing (5%, 3%, 2%).",
+   "ref": "4.1.1.7",
+   "level": "medium"
+  },
+  {
+   "q": "For scrips on which no price bands apply, stock exchanges stop orders placed beyond set price limits through:",
+   "options": [
+    "Dynamic price bands",
+    "Market-wide circuit breakers",
+    "Quantity freeze",
+    "Trade-for-trade settlement"
+   ],
+   "answer": 0,
+   "why": "Scrips with derivatives have no fixed price band, so exchanges use dynamic price bands to reject orders beyond their price limits.",
+   "ref": "4.1.1.7",
+   "level": "medium"
+  },
+  {
+   "q": "What is the base minimum capital (BMC) deposit for a broker that trades only on behalf of clients (no proprietary trading) and without algo trading?",
+   "options": [
+    "₹10 lakh",
+    "₹15 lakh",
+    "₹25 lakh",
+    "₹50 lakh"
+   ],
+   "answer": 1,
+   "why": "BMC: proprietary only without algo ₹10 lakh; clients only without algo ₹15 lakh; both without algo ₹25 lakh; any broker with algo ₹50 lakh.",
+   "ref": "4.1.1.3",
+   "level": "medium"
+  },
+  {
+   "q": "What is the BMC deposit for a stock broker that uses algorithmic trading?",
+   "options": [
+    "₹15 lakh",
+    "₹25 lakh",
+    "₹50 lakh",
+    "₹1 crore"
+   ],
+   "answer": 2,
+   "why": "All brokers with algo trading need ₹50 lakh, whatever their mix of proprietary and client trading.",
+   "ref": "4.1.1.3",
+   "level": "medium"
+  },
+  {
+   "q": "(A) For a member registered on more than one segment of the same exchange, the highest BMC across segments applies. (B) BMC is maintained based on the risk profile of the member. (C) Members get trading exposure against their BMC deposit. Which are correct?",
+   "options": [
+    "Only A and B are correct",
+    "Only B and C are correct",
+    "Only A and C are correct",
+    "All A, B and C are correct"
+   ],
+   "answer": 0,
+   "why": "No exposure is ever granted against BMC; it is kept for contingencies in any segment of the exchange.",
+   "ref": "4.1.1.3",
+   "level": "medium"
+  },
+  {
+   "q": "Which of these are components of the risk management framework in the cash segment?",
+   "options": [
+    "Base minimum capital only",
+    "Liquid assets only",
+    "Net worth of the broker's clients",
+    "Base minimum capital and liquid assets"
+   ],
+   "answer": 3,
+   "why": "The framework lists margin, liquid assets, base minimum capital, pre-trade risk controls and risk reduction mode.",
+   "ref": "4.1.1",
+   "level": "medium"
+  },
+  {
+   "q": "The process by which the clearing corporation computes the potential loss on members' open positions, to ensure their liquid assets cover it, is called:",
+   "options": [
+    "Netting",
+    "Margining",
+    "Novation",
+    "Marking up"
+   ],
+   "answer": 1,
+   "why": "Margining computes the potential loss on open positions (buy and sell) across all of a member's clients, so that the liquid assets deposited cover it.",
+   "ref": "4.1.1.1",
+   "level": "easy"
+  },
+  {
+   "q": "If a clearing member has a margin shortfall, the clearing corporation may:",
+   "options": [
+    "Ask SEBI to cancel the member's registration at once",
+    "Only issue a warning letter",
+    "Advise the exchange to withdraw any or all of the member's membership rights",
+    "Recover the shortfall from the Investor Protection Fund"
+   ],
+   "answer": 2,
+   "why": "This can include withdrawing trading facilities of all its TMs and/or clearing facility of its custodial participants. The CC may also close out positions, levy penalties and invoke BGs/FDRs.",
+   "ref": "4.1.1.3",
+   "level": "medium"
+  },
+  {
+   "q": "(A) No penalty is imposed until there are three margin shortfalls in a month. (B) Non-fulfilment of only a part of the margin obligation is not treated as a violation. Which is true?",
+   "options": [
+    "Only A is true",
+    "Only B is true",
+    "Both A and B are true",
+    "Neither A nor B is true"
+   ],
+   "answer": 3,
+   "why": "Non-fulfilment of the whole or any part of margin obligations is a violation of the clearing agency's rules and attracts penalty.",
+   "ref": "4.1.1.3",
+   "level": "hard"
+  },
+  {
+   "q": "Cross margining across the cash and equity derivatives segments is available to all categories of market participants.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "why": "True. SEBI made cross margining across cash and equity derivatives available to all categories of market participants, for positions that offset each other.",
+   "ref": "4.1.2.1",
+   "level": "medium"
+  },
+  {
+   "q": "Which of these conditions applies to the Minimum Required Corpus (MRC) of the Core SGF?",
+   "options": [
+    "The MRC is fixed for a month",
+    "By the 15th of every month, the CC reviews and determines the MRC for the next month",
+    "By the 15th of every month, the CC also reviews the adequacy of contributions by the contributors",
+    "All of the above"
+   ],
+   "answer": 3,
+   "why": "All three apply. Next month's MRC is the higher of the average daily worst-case stress-test loss and the previous MRC.",
+   "ref": "4.3",
+   "level": "medium"
+  },
+  {
+   "q": "While deciding the fair quantum of the Core SGF corpus, the clearing corporation considers all of these EXCEPT:",
+   "options": [
+    "Risk management system in force",
+    "Current and projected volume/turnover to be cleared and settled on a guaranteed basis",
+    "Net worth of the trading members",
+    "Track record of defaults of members"
+   ],
+   "answer": 2,
+   "why": "The workbook lists exactly three factors: the risk management system, current and projected volumes, and members' default track record. Net worth is a distractor.",
+   "ref": "4.3",
+   "level": "hard"
+  },
+  {
+   "q": "Proof of insurance cover must be submitted to the stock exchange within how many days from the date of expiry of the insurance policy?",
+   "options": [
+    "7 days",
+    "15 days",
+    "30 days",
+    "45 days"
+   ],
+   "answer": 2,
+   "why": "The compliance calendar requires proof of the renewed insurance cover within 30 days from the expiry of the policy.",
+   "ref": "4.2.1",
+   "level": "medium"
   }
  ]
 }

@@ -1,0 +1,128 @@
+<!doctype html>
+<!--
+  Certificate page for a resume link: https://learnings-3e7.pages.dev/nism-vii/certificate/
+  Built by hand (not by build.py). The certificate files next to it are made by
+  NISM-VII/builder/certificate.py from the PDF NISM sends, with personal fields hidden.
+
+  When the final certificate arrives:
+    1. python NISM-VII/builder/certificate.py "<path to the final certificate PDF>"   (check certificate.png)
+    2. In this file, remove the <div class="notice"> block, change "Provisional certificate" in the chips
+       to "Certificate", and update the caption and the image alt text.
+    3. Commit and push. The link stays the same.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NISM VII Certificate · Parvez Ahmed</title>
+<meta name="description" content="Parvez Ahmed passed the NISM Series VII (Securities Operations and Risk Management) certification examination on 17 November 2026 with 77.5%.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%230a6a4c%27/%3E%3Ctext x=%2716%27 y=%2722%27 text-anchor=%27middle%27 font-family=%27Arial,sans-serif%27 font-weight=%27700%27 font-size=%2716%27 fill=%27white%27%3EL%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Learnings">
+<meta property="og:title" content="Parvez Ahmed · NISM Series VII certified">
+<meta property="og:description" content="Passed NISM Series VII (Securities Operations and Risk Management) on 17 November 2026 with 77.5%.">
+<meta property="og:url" content="%%SITE_URL%%/nism-vii/certificate/">
+<meta property="og:image" content="%%SITE_URL%%/nism-vii/certificate/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Parvez Ahmed, NISM Series VII certified, 77.5%">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<style>
+:root {
+  --bg: #f6f8f7; --surface: #ffffff; --sunk: #edf2f0; --ink: #14211c; --ink-2: #3a4943; --muted: #62736b;
+  --line: #d6e0db; --accent: #0a6a4c; --accent-ink: #ffffff; --accent-soft: #e0efe8; --mark: #ffe74a; --mark-ink: #2b2600;
+  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0d1311; --surface: #141c19; --sunk: #1a2420; --ink: #e3ebe7; --ink-2: #c2cec8; --muted: #8fa199;
+    --line: #2a3732; --accent: #4cc497; --accent-ink: #05241a; --accent-soft: #15322a; --mark: #e8d33c; --mark-ink: #1f1b00;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0d1311; --surface: #141c19; --sunk: #1a2420; --ink: #e3ebe7; --ink-2: #c2cec8; --muted: #8fa199;
+  --line: #2a3732; --accent: #4cc497; --accent-ink: #05241a; --accent-soft: #15322a; --mark: #e8d33c; --mark-ink: #1f1b00;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 18px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); text-underline-offset: 3px; }
+.wrap { max-width: 920px; margin: 0 auto; padding: 28px 16px 48px; }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: var(--font-mono); font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.top a { color: var(--muted); text-decoration: none; }
+.top a:hover { color: var(--accent); }
+.top b { color: var(--accent); font-weight: 600; }
+.eyebrow { margin: 40px 0 8px; font-family: var(--font-mono); font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+h1 { font-family: var(--font-display); font-weight: 800; font-size: clamp(30px, 6vw, 48px); line-height: 1.06; letter-spacing: -0.025em; margin: 0 0 14px; text-wrap: balance; }
+.lead { font-size: 20px; color: var(--ink-2); margin: 0 0 18px; max-width: 46em; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; padding: 0; list-style: none; }
+.chips li { font-family: var(--font-mono); font-size: 13px; font-weight: 600; letter-spacing: .03em; padding: 4px 12px; border-radius: 999px; background: var(--sunk); color: var(--ink-2); }
+.chips .pass { background: var(--accent); color: var(--accent-ink); }
+.chips .prov { background: var(--mark); color: var(--mark-ink); }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0; margin: 0 0 24px; border-top: 1px solid var(--line); }
+.facts div { padding: 14px 0; border-bottom: 1px solid var(--line); }
+.facts div:nth-child(odd) { padding-right: 24px; }
+.facts dt { font-family: var(--font-mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.facts dd { margin: 2px 0 0; font-family: var(--font-display); font-size: 20px; font-weight: 600; overflow-wrap: anywhere; }
+.facts dd small { font-family: var(--font-body); font-size: 15px; font-weight: 400; color: var(--muted); }
+.notice { background: var(--accent-soft); border-radius: 10px; padding: 14px 18px; margin: 0 0 28px; font-size: 16px; color: var(--ink-2); }
+.notice b { color: var(--ink); }
+figure { margin: 0 0 12px; }
+figure img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); background: #fff; }
+figcaption { margin-top: 10px; font-size: 15px; color: var(--muted); }
+.btn { display: inline-block; margin: 6px 0 32px; font-family: var(--font-display); font-weight: 600; font-size: 16px; padding: 10px 18px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); text-decoration: none; }
+.btn:hover { filter: brightness(1.08); }
+.prep { border-top: 1px solid var(--line); padding-top: 18px; font-size: 16px; color: var(--ink-2); }
+footer { margin-top: 28px; font-size: 14px; color: var(--muted); }
+@media (max-width: 560px) {
+  body { font-size: 17px; }
+  .eyebrow { margin-top: 28px; }
+  .lead { font-size: 18px; }
+  .facts div:nth-child(odd) { padding-right: 0; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><a href="%%SITE_URL%%/"><b>Learnings</b></a><span>Certificate</span></div>
+
+  <p class="eyebrow">National Institute of Securities Markets</p>
+  <h1>NISM Series VII: Securities Operations and Risk Management</h1>
+  <p class="lead">Parvez Ahmed passed the NISM-Series-VII certification examination on 17 November 2026.</p>
+  <ul class="chips">
+    <li class="pass">Passed</li>
+    <li>77.5%</li>
+    <li class="prov">Provisional certificate</li>
+  </ul>
+
+  <dl class="facts">
+    <div><dt>Candidate</dt><dd>Parvez Ahmed</dd></div>
+    <div><dt>Result</dt><dd>Pass</dd></div>
+    <div><dt>Score</dt><dd>77.5 / 100 <small>(pass mark 50)</small></dd></div>
+    <div><dt>Answers</dt><dd>82 correct, 18 incorrect <small>of 100</small></dd></div>
+    <div><dt>Exam date</dt><dd>17 November 2026</dd></div>
+    <div><dt>Registration number</dt><dd>NISM-202600221589</dd></div>
+  </dl>
+
+  <div class="notice">
+    <b>Provisional certificate.</b> NISM issues it on the day of the exam, valid for 30 days (until 17 December 2026). The final certificate will replace it on this page, at the same link.
+  </div>
+
+  <figure>
+    <a href="certificate.png" title="Open the image at full size"><img src="certificate.png" width="1088" height="1006" alt="NISM provisional certificate for Parvez Ahmed: NISM-Series-VII Securities Operations and Risk Management Certification Examination, 17 November 2026, 77.5 marks out of 100, result Pass."></a>
+    <figcaption>Enrollment number, PAN and home address are hidden for privacy. Everything else is as NISM issued it.</figcaption>
+  </figure>
+  <a class="btn" href="nism-vii-certificate.pdf">Open the full certificate (PDF)</a>
+
+  <p class="prep">I prepared with <a href="../">Learnings</a>, the plain-English NISM VII study guide I built with Claude Code.</p>
+  <footer>Issued by the National Institute of Securities Markets (<a href="https://www.nism.ac.in/" rel="noopener">nism.ac.in</a>). This page shows a copy; NISM's records are the authority.</footer>
+</div>
+</body>
+</html>

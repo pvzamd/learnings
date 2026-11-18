@@ -29,6 +29,56 @@
     {
      "type": "key",
      "text": "For every service beyond broking, the broker must be <b>separately registered with SEBI</b>."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Who / what",
+      "Amount",
+      "Chapter"
+     ],
+     "rows": [
+      [
+       "Corporate trading member: minimum <b>paid-up capital</b>",
+       "₹30 lakh",
+       "2"
+      ],
+      [
+       "Base minimum capital deposit: proprietary only / clients only / both (no algo) / any broker with algo",
+       "₹10 / 15 / 25 / 50 lakh",
+       "4"
+      ],
+      [
+       "Clearing member: <b>liquid</b> net worth, at all times",
+       "₹50 lakh",
+       "4"
+      ],
+      [
+       "Broker offering internet based trading on its own: net worth",
+       "₹50 lakh",
+       "8"
+      ],
+      [
+       "Corporate broker offering margin trading facility: net worth",
+       "₹3 crore",
+       "8"
+      ],
+      [
+       "Portfolio manager: net worth",
+       "₹5 crore",
+       "8"
+      ],
+      [
+       "Custodian: net worth",
+       "₹75 crore",
+       "2"
+      ]
+     ],
+     "caption": "Capital and net worth figures at a glance"
+    },
+    {
+     "type": "trap",
+     "text": "₹30 lakh is a company's <b>paid-up capital</b> for trading membership, not a net worth. ₹50 lakh turns up three times: the BMC of an <b>algo</b> broker, a clearing member's <b>liquid</b> net worth, and the net worth for <b>IBT</b>. Read which one the question asks about."
     }
    ]
   },
@@ -226,6 +276,10 @@
     {
      "type": "trap",
      "text": "Brokers no longer touch MF money or units. If an option says the broker collects funds in its own account and passes them on, it is wrong: pay-in goes straight from the investor to the clearing corporation."
+    },
+    {
+     "type": "trap",
+     "text": "Only the <b>purchase</b> side splits by scheme: units are paid out <b>T+0 for liquid</b> funds and <b>T+1 for others</b>. For <b>redemption</b>, units pay-in is <b>T+0 for every scheme</b>, and the money is paid out <b>T+1 to T+8</b>. Some online answers say T+1 pay-in for equity redemptions or a T+3 pay-out; follow the workbook."
     }
    ]
   },
@@ -249,10 +303,11 @@
        ]
       },
       {
-       "title": "Non-discretionary PM / advisory",
+       "title": "Non-discretionary or advisory PM (two different services)",
        "points": [
-        "Manages funds <b>as per the client's directions</b>",
-        "May invest or advise up to <b>25% of AUM in unlisted securities</b>, on top of what discretionary PMs may buy"
+        "<b>Non-discretionary:</b> manages funds <b>as per the client's directions</b>",
+        "<b>Advisory:</b> only advises; the client decides",
+        "Both may invest or advise up to <b>25% of AUM in unlisted securities</b>, on top of what discretionary PMs may buy"
        ]
       },
       {
@@ -372,6 +427,10 @@
     {
      "type": "trap",
      "text": "₹5 crore is the PM's <b>net worth</b>; ₹50 lakh is the client's <b>minimum investment</b>; ₹3 crore is the MTF net worth (section 8.7). Reports at least every <b>3 months</b>; records for <b>5 years</b>."
+    },
+    {
+     "type": "trap",
+     "text": "Three kinds of 'advice': an <b>advisory portfolio manager</b> works under the PMS rules (₹50 lakh minimum, the 25% unlisted limit); a <b>stock broker</b> giving advice incidental to broking needs no IA registration but follows the IA general obligations; a <b>research analyst</b> needs RA registration even for free reports."
     }
    ]
   },
@@ -629,6 +688,10 @@
     {
      "type": "trap",
      "text": "5 times net worth is the <b>borrowing</b> cap; borrowed funds + 50% of net worth is the <b>exposure</b> cap. Liquidation within <b>5 working days</b> of the margin call. MTF losses are not covered by IPF."
+    },
+    {
+     "type": "trap",
+     "text": "MTF sums: a Group 1 stock <b>in F&O</b> needs VaR + <b>3</b> x ELM (12.5% + 3 x 5% = <b>27.5%</b> in the workbook example); a Group 1 stock <b>not in F&O</b>, or equity ETF units, need VaR + <b>5</b> x ELM (<b>37.5%</b>). If a question asks for the minimum, it is the F&O figure."
     }
    ]
   },
@@ -1596,6 +1659,121 @@
    "why": "The order-routing server must be in India; storing login details, crossing client trades and identical 2FA factors are all prohibited.",
    "ref": "8.8",
    "level": "hard"
+  },
+  {
+   "q": "A client buys a Group 1 stock traded in the F&O segment for ₹100 under MTF. VaR is 12.5% and ELM is 5%. What is the initial margin?",
+   "options": [
+    "27.5% (₹27.50)",
+    "37.5% (₹37.50)",
+    "32.5% (₹32.50)",
+    "17.5% (₹17.50)"
+   ],
+   "answer": 0,
+   "why": "Group 1 F&O stocks need VaR + 3 x ELM = 12.5 + 15 = 27.5% (the workbook's own example). 37.5% (VaR + 5 x ELM) is for non-F&O Group 1 stocks, ETF units, or funded stock kept as maintenance margin.",
+   "ref": "8.7",
+   "level": "hard"
+  },
+  {
+   "q": "Under MTF, a Group 1 stock that is NOT traded in the F&O segment has VaR 12.5% and ELM 5%. What is the initial margin?",
+   "options": [
+    "17.5%",
+    "27.5%",
+    "32.5%",
+    "37.5%"
+   ],
+   "answer": 3,
+   "why": "VaR + 5 x ELM = 12.5 + 25 = 37.5%. The same rate applies to units of equity ETFs.",
+   "ref": "8.7",
+   "level": "hard"
+  },
+  {
+   "q": "On the exchange MF platform, units bought in a liquid fund and in an equity fund are paid out on:",
+   "options": [
+    "T+0 and T+0",
+    "T+1 and T+2",
+    "T+1 and T+1",
+    "T+0 and T+1"
+   ],
+   "answer": 3,
+   "why": "Units pay-out is T+0 for liquid funds and T+1 for other funds (if funds reach the CC by cut-off). For redemption, units pay-in is T+0 and funds pay-out T+1 to T+8.",
+   "ref": "8.3",
+   "level": "medium"
+  },
+  {
+   "q": "Which facilities do exchanges give brokers along with MF order entry? (A) Bulk orders via offline order entry (B) Online backup of the day's orders (C) Printing confirmation slips online or offline",
+   "options": [
+    "A and B only",
+    "A and C only",
+    "B and C only",
+    "All A, B and C"
+   ],
+   "answer": 3,
+   "why": "All three are listed as additional facilities on the exchange MF platform.",
+   "ref": "8.3",
+   "level": "easy"
+  },
+  {
+   "q": "An MF redemption order in depository mode can be processed even if the broker does not enter the client's depository details.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "why": "False. In depository mode, the DP ID and beneficiary ID from the DP master are mandatory. In physical mode, an additional purchase needs the folio number.",
+   "ref": "8.3",
+   "level": "medium"
+  },
+  {
+   "q": "Every portfolio manager must appoint a custodian for the securities it manages or administers, unless it:",
+   "options": [
+    "Provides only advisory services",
+    "Has fewer than 100 clients",
+    "Has a net worth above ₹50 crore",
+    "Manages only listed securities"
+   ],
+   "answer": 0,
+   "why": "The custodian rule does not apply to a portfolio manager that provides only advisory services.",
+   "ref": "8.4",
+   "level": "medium"
+  },
+  {
+   "q": "What registration fee does a portfolio manager pay SEBI at the time of grant of its certificate of registration?",
+   "options": [
+    "₹1 lakh",
+    "₹5 lakh",
+    "₹10 lakh",
+    "₹25 lakh"
+   ],
+   "answer": 2,
+   "why": "₹1 lakh non-refundable application fee; ₹10 lakh registration fee on grant; then ₹5 lakh every three years to keep it in force.",
+   "ref": "8.4",
+   "level": "medium"
+  },
+  {
+   "q": "(A) In discretionary PMS, the portfolio manager makes the investment decisions on behalf of the client. (B) PMS is normally offered to retail investors investing below ₹2 lakh. (C) A broker wanting to offer PMS must get a separate PMS registration from SEBI. Which are correct?",
+   "options": [
+    "Only A and B are correct",
+    "Only A and C are correct",
+    "Only B and C are correct",
+    "All A, B and C are correct"
+   ],
+   "answer": 1,
+   "why": "PMS is meant for HNIs (minimum ₹50 lakh), not small retail investors, and needs its own SEBI registration.",
+   "ref": "8.4",
+   "level": "medium"
+  },
+  {
+   "q": "For internet based trading, the broker must capture which detail of where the orders originate?",
+   "options": [
+    "The client's IP (Internet Protocol) address",
+    "The client's digital signature",
+    "The client's postal address",
+    "The client's employer details"
+   ],
+   "answer": 0,
+   "why": "IBT/STWT rules require the broker to capture the IP address from which orders originate.",
+   "ref": "8.8",
+   "level": "easy"
   }
  ]
 }

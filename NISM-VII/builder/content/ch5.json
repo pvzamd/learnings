@@ -299,6 +299,10 @@
     {
      "type": "trap",
      "text": "The seller instructs his <b>Depository Participant</b>, not the clearing bank or the CC."
+    },
+    {
+     "type": "trap",
+     "text": "A <b>Standing Instruction</b> is the buyer's (transferee's) convenience for <b>receiving</b> securities. The seller delivers through a delivery instruction slip or DDPI. Some online banks say a seller can give an SI for delivering; the July 2026 workbook does not say that."
     }
    ]
   },
@@ -1450,7 +1454,7 @@
     "Make a net pay-in of ₹9"
    ],
    "answer": 2,
-   "why": "Cash and F&O obligations are netted: he receives ₹110 for the put delivery and owes ₹101 for the purchase, so a net pay-out of ₹9 and no share movement.",
+   "why": "Cash and F&O obligations are netted: he receives ₹110 for the put delivery and owes ₹101 for the purchase, so a net pay-out of ₹9 and no share movement. The ₹100 settlement price only shows the put is in the money (below the ₹110 strike); exercise is settled at the strike.",
    "ref": "5.6.4",
    "level": "medium"
   },
@@ -1566,6 +1570,69 @@
    "why": "Unlike a normal demat account, the CM gets no ownership or beneficiary rights in the pool account; benefits are passed on to beneficiaries.",
    "ref": "5.4",
    "level": "easy"
+  },
+  {
+   "q": "After trades are executed, who passes the trade details to the clearing corporation?",
+   "options": [
+    "The exchange",
+    "The stock broker",
+    "The investor's depository participant",
+    "The clearing bank"
+   ],
+   "answer": 0,
+   "why": "Trade details reach the clearing corporation from the exchange; the CC then determines members' obligations.",
+   "ref": "5.6",
+   "level": "easy"
+  },
+  {
+   "q": "In the cash segment, the clearing corporation determines obligations after custodial confirmation.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "why": "True. Institutional trades are first confirmed by custodians; the CC then applies multilateral netting and determines obligations.",
+   "ref": "5.6",
+   "level": "easy"
+  },
+  {
+   "q": "A transfer of securities done on a person-to-person basis, not on a recognised stock exchange, is called:",
+   "options": [
+    "A market trade",
+    "An auction trade",
+    "A block deal",
+    "An off-market transaction"
+   ],
+   "answer": 3,
+   "why": "A trade not done on a recognised stock exchange is an off-market trade. A market trade is one settled through the participation of a clearing corporation.",
+   "ref": "5.5",
+   "level": "easy"
+  },
+  {
+   "q": "Who acts as the clearing member for trades done by mutual funds in the cash segment?",
+   "options": [
+    "Custodians",
+    "The mutual funds themselves",
+    "The trading members who executed the trades",
+    "The depositories"
+   ],
+   "answer": 0,
+   "why": "Mutual funds are institutional investors, and institutional trades are settled through custodians, which are clearing members of the exchange.",
+   "ref": "5.4",
+   "level": "easy"
+  },
+  {
+   "q": "In the depository system, who must give instructions to their depository participants for delivering and receiving securities?",
+   "options": [
+    "Only the transferor",
+    "Only the transferee",
+    "The stock broker on behalf of both",
+    "Both the transferor and the transferee"
+   ],
+   "answer": 3,
+   "why": "Both give instructions: the transferor to deliver, the transferee to receive. The transferee may give a one-time Standing Instruction instead of a receipt instruction each time.",
+   "ref": "5.5",
+   "level": "medium"
   }
  ]
 }

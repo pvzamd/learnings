@@ -76,6 +76,10 @@
     {
      "type": "trap",
      "text": "Order <i>routing</i> is front office, but the <i>risk management</i> on that order is middle office. Confirmation is back office."
+    },
+    {
+     "type": "key",
+     "text": "Why is clearing and settlement a broker's <b>back office</b> job when the clearing corporation does it? The CC does the market-wide part: netting every member's trades and guaranteeing settlement. The broker's back office does its own side: taking the obligations from the CC, making pay-in and receiving pay-out, updating client accounts and issuing contract notes."
     }
    ]
   },
@@ -523,6 +527,10 @@
     {
      "type": "trap",
      "text": "IPV <b>can</b> be relied upon across SEBI intermediaries, and Authorised Persons <b>can</b> perform it. Reject options like 'only the broker's own employee may do IPV'."
+    },
+    {
+     "type": "trap",
+     "text": "Exam trap: 'Every SEBI registered intermediary must collect and verify Proof of Identity (PoI) and Proof of Address (PoA) <b>from the investor</b>' is <b>true</b>, word for word from the workbook. Don't mark it wrong because KRA/CKYC let intermediaries reuse records: the exam follows the workbook's sentence."
     }
    ]
   },
@@ -3599,6 +3607,225 @@
    "answer": 3,
    "why": "Corporate actions and benefits remain with the lender, the actual owner.",
    "ref": "3.4.11",
+   "level": "easy"
+  },
+  {
+   "q": "Before a phone order is accepted, the dealing desk may ask the client questions to confirm the caller is genuine. These include the client's:",
+   "options": [
+    "Date of birth and PAN",
+    "User ID and TPIN",
+    "Bank account number",
+    "Demat account number and DP ID"
+   ],
+   "answer": 1,
+   "why": "The client may have to answer the Dealing Desk Executive's questions, including user ID and TPIN. Phone orders must also be recorded on a telephone recording system.",
+   "ref": "3.1.1",
+   "level": "easy"
+  },
+  {
+   "q": "Which type of order is executed immediately, subject to a counter order being available, without the client specifying a price?",
+   "options": [
+    "Limit order",
+    "Stop loss order",
+    "Market order",
+    "Good till cancelled order"
+   ],
+   "answer": 2,
+   "why": "A market order buys or sells at the best price available in the market depth. A limit order waits for a matching counter order at the limit price or better.",
+   "ref": "3.2.2",
+   "level": "easy"
+  },
+  {
+   "q": "An order is partially executed. During trading hours, the client can modify or cancel:",
+   "options": [
+    "The whole order, including the executed part",
+    "Only the open (unexecuted) part of the order",
+    "Nothing, since part of it has traded",
+    "Only the price, not the quantity"
+   ],
+   "answer": 1,
+   "why": "Orders can be modified or cancelled during trading hours and the pre-open stage if not fully executed; for a partly executed order, only the unexecuted part can be changed.",
+   "ref": "3.2.3",
+   "level": "medium"
+  },
+  {
+   "q": "Cancellation of trades by mutual consent (trade annulment) is a common practice in the exchange traded market.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "why": "False. Annulments need exchange approval under the SEBI/exchange annulment policy, usually arise from order entry errors, and are not a common practice.",
+   "ref": "3.1.3",
+   "level": "easy"
+  },
+  {
+   "q": "(A) In 2004, SEBI mandated that all institutional trades executed on stock exchanges be processed through Straight Through Processing (STP). (B) STP automates the end-to-end processing of transactions in financial instruments. Which is true?",
+   "options": [
+    "Only A is true",
+    "Only B is true",
+    "Both A and B are true",
+    "Neither A nor B is true"
+   ],
+   "answer": 2,
+   "why": "Both are true. STP captures and processes a transaction in one pass, from the first deal to final settlement, across front, middle and back office.",
+   "ref": "3.1.4",
+   "level": "medium"
+  },
+  {
+   "q": "The process of adding further information to an instruction for a trade that has already been executed is called:",
+   "options": [
+    "Trade enrichment",
+    "Trade modification",
+    "Trade affirmation",
+    "Trade annulment"
+   ],
+   "answer": 0,
+   "why": "Trade enrichment runs automatically after each execution in the back office, adding the details needed for clearing (F&O) or settlement (cash).",
+   "ref": "3.4",
+   "level": "medium"
+  },
+  {
+   "q": "(A) The minimum order size in the block deal window is ₹25 crore. (B) The block deal window is available twice a day. (C) Block deals and bulk deals are the same thing. Which are correct?",
+   "options": [
+    "Only A and B are correct",
+    "Only B and C are correct",
+    "Only A and C are correct",
+    "All A, B and C are correct"
+   ],
+   "answer": 0,
+   "why": "Under SEBI's October 2025 framework, block orders must be at least ₹25 crore, in a morning (8:45-9:00 am) and an afternoon (2:05-2:20 pm) window. A block deal is distinct from a bulk deal.",
+   "ref": "3.4.9",
+   "level": "medium"
+  },
+  {
+   "q": "The SEBI turnover fee for equities, equity derivatives and currency derivatives is:",
+   "options": [
+    "0.01% of transaction value",
+    "0.001% of transaction value",
+    "0.0001% of transaction value (₹10 per ₹1 crore)",
+    "₹5 per ₹1 crore"
+   ],
+   "answer": 2,
+   "why": "0.0001% = ₹10 per ₹1 crore of turnover. (₹5 per crore is the interest rate derivatives rate.) Brokers collect it from clients and remit it via the exchanges.",
+   "ref": "3.4.6",
+   "level": "medium"
+  },
+  {
+   "q": "In the equity cash segment, the maximum brokerage a broker can charge is:",
+   "options": [
+    "2.5% of the trade value, excluding statutory levies",
+    "1% of the trade value",
+    "2% of the trade value",
+    "3% of the trade value"
+   ],
+   "answer": 0,
+   "why": "The cap is 2.5% of trade value (25 paise per share if the share is worth ₹10 or less). For options it is 2.5% of premium or ₹100 per lot, whichever is higher.",
+   "ref": "3.2.1.8",
+   "level": "easy"
+  },
+  {
+   "q": "Losses caused by economic developments and political destabilisation (rising fiscal gap, terrorism, energy price shocks) that pull down equity prices fall under:",
+   "options": [
+    "Credit risk",
+    "Operational risk",
+    "Legal risk",
+    "Market risk"
+   ],
+   "answer": 3,
+   "why": "Market risk is the erosion of value of securities due to factors beyond the firm's control, such as economic developments and political destabilisation.",
+   "ref": "3.3.1.2",
+   "level": "medium"
+  },
+  {
+   "q": "The risk that an entity may not be able to enforce a contract against another party is called:",
+   "options": [
+    "Systemic risk",
+    "Legal risk",
+    "Market risk",
+    "Operational risk"
+   ],
+   "answer": 1,
+   "why": "Legal risk covers unenforceable or illegal contracts and counterparties who signed without proper authority.",
+   "ref": "3.3.1.2",
+   "level": "easy"
+  },
+  {
+   "q": "For a stock broker, denial of a matched order by a client is an example of:",
+   "options": [
+    "Operational risk",
+    "Market risk",
+    "Systemic risk",
+    "Legal risk"
+   ],
+   "answer": 0,
+   "why": "The workbook lists denial of matched orders, trading errors and non-delivery of scrips as operational risks. Don't mix it up with non-confirmation of a DVP trade by a custodian, which is credit risk.",
+   "ref": "3.3.1.2",
+   "level": "hard"
+  },
+  {
+   "q": "Which part of a broking firm monitors the post-market processing of transactions, and is where the trade ends?",
+   "options": [
+    "Front office",
+    "Middle office",
+    "Back office",
+    "Dealing desk"
+   ],
+   "answer": 2,
+   "why": "The back office handles confirmation, payments, settlements and accounting: the post-market processing of trades.",
+   "ref": "3.4",
+   "level": "easy"
+  },
+  {
+   "q": "In a broking firm, placing orders, routing them through the trading platform and their matching into trades are generally:",
+   "options": [
+    "Front office functions",
+    "Middle office functions",
+    "Back office functions",
+    "Clearing corporation functions"
+   ],
+   "answer": 0,
+   "why": "Front office: placing, routing and matching orders. Middle office: risk management. Back office: trade confirmation, clearing and settlement.",
+   "ref": "3.1",
+   "level": "easy"
+  },
+  {
+   "q": "Which of these is acceptable evidence that a client placed an order?",
+   "options": [
+    "Email from the client's authorised email id",
+    "Physical record written and signed by the client",
+    "Log for internet transactions",
+    "All of the above"
+   ],
+   "answer": 3,
+   "why": "Brokers execute client trades only after keeping evidence of the order: a signed physical record, telephone recording, email from the authorised id, internet log, SMS record or any other legally verifiable record.",
+   "ref": "3.1.1",
+   "level": "easy"
+  },
+  {
+   "q": "Which statement about KYC is correct?",
+   "options": [
+    "Each intermediary may design its own KYC form",
+    "Every SEBI registered intermediary must collect and verify Proof of Identity and Proof of Address from the investor",
+    "In-Person Verification done by one SEBI registered intermediary cannot be relied upon by another",
+    "Digital KYC can start without the client's express consent"
+   ],
+   "answer": 1,
+   "why": "This is the workbook's own sentence. All intermediaries use the same KYC form, IPV can be relied on across intermediaries, and digital KYC needs the client's express consent.",
+   "ref": "3.2.1.2b",
+   "level": "medium"
+  },
+  {
+   "q": "Which process begins as soon as members' obligations are determined through the clearing process?",
+   "options": [
+    "Order matching",
+    "Trade enrichment",
+    "Novation",
+    "Settlement"
+   ],
+   "answer": 3,
+   "why": "Clearing determines obligations; the settlement process begins as soon as those obligations are determined.",
+   "ref": "3.1.5",
    "level": "easy"
   }
  ]

@@ -101,6 +101,64 @@
     {
      "type": "hook",
      "text": "Marketable, pooled, derived, securitised or government-issued = security. Life cover plus investment (ULIP) = not. The two newest entries are about <b>Gold and Zero</b>."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Word in the workbook",
+      "Plain meaning"
+     ],
+     "rows": [
+      [
+       "Pledge",
+       "Locking your shares as security for someone. They stay in your demat account, but you can't sell them freely until the pledge is released."
+      ],
+      [
+       "Invoke (a pledge)",
+       "The person holding the pledge takes the shares, for example to recover unpaid dues."
+      ],
+      [
+       "Encumbrance",
+       "Any lock or claim on securities, such as a pledge. 'Free balance' means no lock at all."
+      ],
+      [
+       "Monies",
+       "Plural of money: separate pots of funds, e.g. a member's deposits in different segments."
+      ],
+      [
+       "Levy",
+       "To impose or charge: a fee, tax, penalty or margin."
+      ],
+      [
+       "Obligation",
+       "What a member must pay or deliver in a settlement."
+      ],
+      [
+       "Pay-in / pay-out",
+       "Funds or securities going <b>to</b> / coming <b>from</b> the clearing corporation."
+      ],
+      [
+       "Square off",
+       "Close a position with an opposite trade."
+      ],
+      [
+       "Haircut",
+       "The cut taken off collateral's value to allow for price falls."
+      ],
+      [
+       "Cum / ex",
+       "<b>With</b> / <b>without</b> the benefit of a corporate action."
+      ],
+      [
+       "Award",
+       "The arbitrator's final decision in a dispute."
+      ],
+      [
+       "Party 'against whom' / 'in whose favour'",
+       "The side that <b>lost</b> / the side that <b>won</b>."
+      ]
+     ],
+     "caption": "Words that trip people up"
     }
    ]
   },
@@ -482,6 +540,45 @@
     {
      "type": "key",
      "text": "Exchange-traded derivatives are <b>futures and options</b>, on stocks, indices, currencies, interest rates and commodities. For derivatives, 'OTC' means anything off-exchange, <b>including electronic trading platforms</b>."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Position",
+      "Premium",
+      "What it holds"
+     ],
+     "rows": [
+      [
+       "Call buyer (long call)",
+       "Pays",
+       "Right to <b>buy</b> at the strike price"
+      ],
+      [
+       "Call seller / writer (short call)",
+       "Receives",
+       "Obligation to <b>sell</b> if the buyer exercises"
+      ],
+      [
+       "Put buyer (long put)",
+       "Pays",
+       "Right to <b>sell</b> at the strike price"
+      ],
+      [
+       "Put seller / writer (short put)",
+       "Receives",
+       "Obligation to <b>buy</b> if the buyer exercises"
+      ]
+     ],
+     "caption": "Four positions: calls and puts are separate contracts, each with its own buyer and seller"
+    },
+    {
+     "type": "p",
+     "text": "'Buyer' always means the buyer of the <b>contract</b> (the right), not of the shares. A put buyer bought the right to <b>sell</b>. <b>Moneyness</b> compares the underlying's price with the strike and ignores the premium: a call is <b>in the money</b> when the price is above the strike, a put when it is below; <b>at the money</b> means price equals strike; <b>out of the money</b> means no intrinsic value. At expiry, ITM options are exercised automatically; OTM options just lapse, and the buyer loses only the premium paid."
+    },
+    {
+     "type": "trap",
+     "text": "Index options are cash settled (and European: exercised only on expiry), but single stock futures and options are <b>physically settled</b>. Some online answers say all Indian options are cash settled; that is wrong for this exam."
     }
    ]
   },
@@ -1620,6 +1717,93 @@
    ],
    "answer": 1,
    "why": "Direct issuer-investor contact happens in the primary market; secondary market deals are between two investors.",
+   "ref": "1.2",
+   "level": "easy"
+  },
+  {
+   "q": "Which of these are money market instruments?",
+   "options": [
+    "Bankers' acceptances",
+    "Repos",
+    "Negotiable certificates of deposit",
+    "All of the above"
+   ],
+   "answer": 3,
+   "why": "The money market deals in short-term instruments (1 day to 1 year) such as bankers' acceptances, CDs, commercial paper, repos, call/notice/term money and T-bills.",
+   "ref": "1.3",
+   "level": "easy"
+  },
+  {
+   "q": "In which money market product are funds borrowed against collateral?",
+   "options": [
+    "Call money",
+    "Repo",
+    "Notice money",
+    "Term money"
+   ],
+   "answer": 1,
+   "why": "A repo (ready forward contract) is borrowing by selling securities with an agreement to buy them back, so it is collateralised. Call, notice and term money are uncollateralised interbank borrowing.",
+   "ref": "1.3",
+   "level": "medium"
+  },
+  {
+   "q": "Which market provides liquidity to the instruments issued in the securities market?",
+   "options": [
+    "Primary market",
+    "Money market",
+    "Secondary market",
+    "Currency market"
+   ],
+   "answer": 2,
+   "why": "Issuers raise capital in the primary market; the secondary market gives those instruments liquidity through trading and settlement on stock exchanges.",
+   "ref": "1.2",
+   "level": "easy"
+  },
+  {
+   "q": "All index futures and index options contracts in India are cash settled.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "why": "True. Index F&O contracts are cash settled, while single stock futures and options are physically settled.",
+   "ref": "1.4.2.1",
+   "level": "easy"
+  },
+  {
+   "q": "REITs registered with SEBI invest mainly in:",
+   "options": [
+    "Residential housing projects",
+    "Commercial real estate assets",
+    "Agricultural land",
+    "Infrastructure projects such as roads and power lines"
+   ],
+   "answer": 1,
+   "why": "REITs are trusts that invest in commercial real estate assets. Infrastructure projects are what InvITs invest in.",
+   "ref": "1.4.4",
+   "level": "easy"
+  },
+  {
+   "q": "Entities in the IFSC at GIFT City, Gandhinagar are recognised as non-resident entities under the FEMA regulations of the RBI.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "why": "True. The IFSC is a deemed foreign territory dealing in foreign currency, and its entities are treated as non-residents under FEMA.",
+   "ref": "1.5",
+   "level": "medium"
+  },
+  {
+   "q": "Who among these are major players in the primary market?",
+   "options": [
+    "Mutual funds",
+    "Foreign Portfolio Investors",
+    "Individual investors",
+    "All of the above"
+   ],
+   "answer": 3,
+   "why": "The primary market's players include merchant bankers, mutual funds, FIs, FPIs, individual investors, issuers, bankers to the issue, brokers, depositories, SCSBs and DPs.",
    "ref": "1.2",
    "level": "easy"
   }

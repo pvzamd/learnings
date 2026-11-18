@@ -104,7 +104,8 @@ assert(els["#nav"].innerHTML.includes("All courses") && els["#nav"].innerHTML.in
 for (let i = 0; i < 40; i++) click({ act: i % 3 ? "fc-got" : "fc-again" });
 
 go("#quiz-3"); click({ act: "quiz-go", n: "10" });
-for (let i = 0; i < 10; i++) { click({ act: "quiz-pick", i: String(i % 4) }); click({ act: "quiz-next" }); }
+// pick A or B only: True/False questions have no C/D, and an out-of-range pick is (rightly) ignored
+for (let i = 0; i < 10; i++) { click({ act: "quiz-pick", i: String(i % 2) }); click({ act: "quiz-next" }); }
 assert(/out of 10/.test(els["#view"].innerHTML), "quiz result");
 out.push("quiz: " + els["#view"].innerHTML.match(/<h1>(.*?)<\/h1>/)[1]);
 

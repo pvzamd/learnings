@@ -1713,6 +1713,58 @@
    "why": "At least 70% of IPF income is ploughed back into the fund; 25% can be used for investor education and awareness.",
    "ref": "7.4",
    "level": "medium"
+  },
+  {
+   "q": "By when must stock brokers disclose on their websites the data on complaints received against them and their redressal?",
+   "options": [
+    "By the 5th of the succeeding month",
+    "By the 15th of the succeeding month",
+    "By the 30th of the same month",
+    "By the 7th of the succeeding month"
+   ],
+   "answer": 3,
+   "why": "Brokers publish complaint data in SEBI's format by the 7th of the succeeding month.",
+   "ref": "7.2.1",
+   "level": "medium"
+  },
+  {
+   "q": "SEBI advised whom to open or maintain at least one Investor Service Centre (ISC) for investors?",
+   "options": [
+    "Stock brokers",
+    "Stock exchanges",
+    "Depositories",
+    "Custodians"
+   ],
+   "answer": 1,
+   "why": "Stock exchanges must run ISCs (in metro cities, and more for exchanges with nationwide terminals), offering counselling and basic facilities.",
+   "ref": "7.2.3",
+   "level": "easy"
+  },
+  {
+   "q": "The common Online Dispute Resolution (ODR) Portal set up by SEBI harnesses:",
+   "options": [
+    "Online conciliation and online arbitration",
+    "Only online arbitration",
+    "Only online conciliation",
+    "Physical arbitration at exchange offices"
+   ],
+   "answer": 0,
+   "why": "The ODR Portal harnesses online conciliation and online arbitration for disputes in the securities market.",
+   "ref": "7.3",
+   "level": "easy"
+  },
+  {
+   "q": "Under the SEBI (Intermediaries) Regulations, 2008, when must a stock broker upload on its website the number of grievances received, redressed and unresolved beyond three months?",
+   "options": [
+    "By the 7th of every month",
+    "Within 21 days of each complaint",
+    "Once a year, by 31st March",
+    "At the end of each quarter of the financial year"
+   ],
+   "answer": 3,
+   "why": "This upload is quarterly. Don't mix it up with the monthly disclosure of complaint data under the Investor Charter, due by the 7th of the succeeding month.",
+   "ref": "7.2.1",
+   "level": "hard"
   }
  ]
 }

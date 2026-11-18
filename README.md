@@ -15,6 +15,7 @@ assets/
 <COURSE>/               one folder per course, e.g. NISM-VII/
   site/index.html       the hosted guide (built by builder/)
   site/og.png           the course's link-preview image
+  site/certificate/     my exam certificate page (personal fields hidden), linked from my resume
   builder/              source of the guide (not published)
     content/chN.json    chapter notes, numbers, flashcards, questions
     template.html       the app; build.py puts the chapter data into it
@@ -22,6 +23,8 @@ assets/
     validate.py         checks a chapter file against SCHEMA.md
     test.mjs            headless smoke test of the built guide
     og-card.html        source for site/og.png
+    certificate.py      makes the redacted certificate PDF/PNG for site/certificate/ from NISM's PDF
+    certificate-og.html source for site/certificate/og.png
   private/              official workbook, private links (gitignored, never published)
 ```
 
@@ -39,7 +42,7 @@ Edit a chapter file, validate it, rebuild `site/index.html`, run the test, then 
 
 ## Progress sync
 
-There's no server. The guide's "Your progress & sync" page packs a visitor's progress into a code of about 110 characters: chapters read, plan days, best quiz scores, mistakes, and questions already used in mocks, plus a version, fingerprint and checksum. It offers the code as a link and a QR code. The code sits after `#` in the link, so it's never sent to the host. Opening the link on another device merges the progress in and never removes or lowers anything. The QR encoder is built into the guide (no library); `test.mjs` checks it against published reference values and decodes every symbol it makes.
+There's no server. The guide's "Your progress & sync" page packs a visitor's progress into a code of about 140 characters: chapters read, plan days, best quiz scores, mistakes, and questions already used in mocks, plus a version, fingerprint and checksum. It offers the code as a link and a QR code. The code sits after `#` in the link, so it's never sent to the host. Opening the link on another device merges the progress in and never removes or lowers anything. The QR encoder is built into the guide (no library); `test.mjs` checks it against published reference values and decodes every symbol it makes.
 
 ## Building the site
 

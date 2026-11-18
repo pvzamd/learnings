@@ -544,6 +544,10 @@
        "Shares and funds on <b>Auction + 1 day</b>"
       ]
      ]
+    },
+    {
+     "type": "trap",
+     "text": "Times that look alike: <b>1:45-2:00 pm</b> is the VWAP window that sets the afternoon block deal price (the window itself runs 2:05-2:20 pm), not an auction. Shortage auctions run on settlement day after pay-out: <b>BSE 2:00-2:45 pm</b>, <b>NSE 2:30 pm onwards</b>. <b>3:15-3:35 pm</b> is the Closing Auction Session, which fixes closing prices."
     }
    ]
   },
@@ -1998,6 +2002,221 @@
    "why": "CCs may charge fees for internal shortage auctions and may not provide settlement guarantee for them.",
    "ref": "6.5.1.1",
    "level": "medium"
+  },
+  {
+   "q": "(A) The settlement obligation methodology is the same for all products and segments. (B) Settlement obligations are computed using a predefined methodology specified for the segment/product. Which is true?",
+   "options": [
+    "Only A",
+    "Only B",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The CC uses a predefined methodology, but it is specified per segment/product (netted, gross trade-for-trade, etc.), so it is not the same everywhere.",
+   "ref": "6.2",
+   "level": "medium"
+  },
+  {
+   "q": "In equity derivatives, which funds obligations are generated on a net basis at clearing member level?",
+   "options": [
+    "Daily mark-to-market settlement",
+    "Premium settlement",
+    "Final exercise settlement of cash-settled options",
+    "All of the above"
+   ],
+   "answer": 3,
+   "why": "Daily MTM, final settlement of cash-settled futures, premium settlement and final exercise settlement of cash-settled options are all netted at CM level.",
+   "ref": "6.6.2",
+   "level": "medium"
+  },
+  {
+   "q": "The daily mark-to-market settlement of futures contracts is always:",
+   "options": [
+    "Cash settled",
+    "Settled by delivery",
+    "Adjusted against liquid assets",
+    "Adjusted against option positions"
+   ],
+   "answer": 0,
+   "why": "Daily MTM of all futures contracts is cash settled; open positions are then reset to the daily settlement price.",
+   "ref": "6.6",
+   "level": "easy"
+  },
+  {
+   "q": "The daily settlement price of a futures contract is normally its:",
+   "options": [
+    "Closing price",
+    "Opening price",
+    "Day's high",
+    "Average of the day's high and low"
+   ],
+   "answer": 0,
+   "why": "The closing price of the contract is the daily settlement price; for illiquid contracts a theoretical price is computed per SEBI guidelines.",
+   "ref": "6.6.1",
+   "level": "easy"
+  },
+  {
+   "q": "The final settlement price for F&O on individual securities is the closing price of the underlying in the capital market segment, across exchanges, on:",
+   "options": [
+    "The first trading day of the contract",
+    "The last trading day of the contract",
+    "The day before the last trading day",
+    "The record date"
+   ],
+   "answer": 1,
+   "why": "Final settlement uses the underlying's closing price on the last trading day (for an index, the index close on that exchange).",
+   "ref": "6.6.1",
+   "level": "medium"
+  },
+  {
+   "q": "Corporate action adjustments in equity F&O may modify:",
+   "options": [
+    "Strike price",
+    "Position",
+    "Market lot / multiplier",
+    "All of the above"
+   ],
+   "answer": 3,
+   "why": "Any or all of strike price, position and market lot may change; sometimes the contract is force-closed and adjusted contracts trade instead.",
+   "ref": "6.7.2",
+   "level": "easy"
+  },
+  {
+   "q": "For a rights issue, how are the strike price and market lot of F&O contracts adjusted?",
+   "options": [
+    "Strike multiplied by the adjustment factor; market lot divided by it",
+    "Strike divided by the adjustment factor; market lot multiplied by it",
+    "Both multiplied by the adjustment factor",
+    "No adjustment is made for rights"
+   ],
+   "answer": 0,
+   "why": "Rights is the reverse of bonus and splits: there the strike is divided and the lot multiplied; for rights the strike is multiplied and the lot (and position) divided.",
+   "ref": "6.7.5.2",
+   "level": "hard"
+  },
+  {
+   "q": "For a stock split or consolidation in the ratio A:B, the adjustment factor is:",
+   "options": [
+    "A/B",
+    "B/A",
+    "(A+B)/B",
+    "A x B"
+   ],
+   "answer": 0,
+   "why": "Splits and consolidations use A/B; (A+B)/B is the bonus factor.",
+   "ref": "6.7.5.1",
+   "level": "medium"
+  },
+  {
+   "q": "No adjustment is made in equity F&O for ordinary dividends (below 2% of the market value of the stock).",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "why": "True. Only extraordinary dividends (2% or more) are adjusted, by reducing the dividend from all strike prices.",
+   "ref": "6.7.5.3",
+   "level": "easy"
+  },
+  {
+   "q": "In a merger, un-expired F&O contracts outstanding on the last cum-date are compulsorily settled at the settlement price, which is the underlying's closing price on the last cum-date.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "why": "True. The exact last cum-date is informed to members when the record date for the merger is announced.",
+   "ref": "6.7.5.4",
+   "level": "medium"
+  },
+  {
+   "q": "After the record date for a merger is announced, fresh F&O contracts continue to be introduced on the underlying that will cease to exist after the merger.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "why": "False. After the record date is announced, no fresh F&O contracts are introduced on an underlying that will cease to exist after the merger/demerger.",
+   "ref": "6.7.5.4",
+   "level": "medium"
+  },
+  {
+   "q": "A client fails to deliver shares that another client of the same member has bought, so netting leaves no obligation with the CC. The member can report this internal shortage to the CC for:",
+   "options": [
+    "Self-auction",
+    "Close-out at the day's high",
+    "Cancellation of the trade",
+    "Arbitration"
+   ],
+   "answer": 0,
+   "why": "Members submit internal shortages on pay-in day for self-auction; these are clubbed with normal shortages and auctioned by the CC.",
+   "ref": "6.5.1.1",
+   "level": "medium"
+  },
+  {
+   "q": "An auction tender notice issued by exchanges/CCs informs trading members about:",
+   "options": [
+    "Names of the scrips short or not delivered",
+    "Quantity slated for auction",
+    "Date and time of the auction session",
+    "All of the above"
+   ],
+   "answer": 3,
+   "why": "The notice gives all three: the scrips short, the quantity for auction, and the date and time of the auction session.",
+   "ref": "6.5.1",
+   "level": "easy"
+  },
+  {
+   "q": "Under T+1 settlement, the auction for a T-day shortage is held on T+1. When are the auction pay-in and pay-out?",
+   "options": [
+    "The same day as the auction",
+    "The next day (T+2)",
+    "T+3",
+    "Within one week"
+   ],
+   "answer": 1,
+   "why": "Auction on or by T+1; auction settlement (pay-in and pay-out) on or by T+2.",
+   "ref": "6.5",
+   "level": "medium"
+  },
+  {
+   "q": "Unless the client has authorised a running account, a broker must settle the client's funds within what time of the pay-out?",
+   "options": [
+    "24 hours / 1 working day",
+    "3 working days",
+    "7 days",
+    "30 days"
+   ],
+   "answer": 0,
+   "why": "Funds are settled within 24 hours/1 working day of pay-out, unless the client specifically authorises a running account (funds only).",
+   "ref": "6.3.1",
+   "level": "medium"
+  },
+  {
+   "q": "(A) Running accounts are settled on the first Friday and/or Saturday of the month/quarter. (B) Running account settlement applies to funds only, not securities. (C) The client chooses monthly or quarterly settlement. Which are correct?",
+   "options": [
+    "Only A and B are correct",
+    "Only B and C are correct",
+    "Only A and C are correct",
+    "All A, B and C are correct"
+   ],
+   "answer": 3,
+   "why": "All three are correct. The exchanges jointly publish the annual calendar of settlement dates; running account for securities was discontinued in 2019.",
+   "ref": "6.3.1",
+   "level": "medium"
+  },
+  {
+   "q": "In an options contract, the premium is:",
+   "options": [
+    "Paid by the seller and received by the buyer",
+    "Paid by both parties to the clearing corporation",
+    "Paid by the buyer and received by the seller",
+    "Paid only if the option is exercised"
+   ],
+   "answer": 2,
+   "why": "The buyer pays the premium for the right; the seller (writer) receives it for taking on the obligation. Premiums are netted per client per contract in daily premium settlement.",
+   "ref": "6.6",
+   "level": "easy"
   }
  ]
 }

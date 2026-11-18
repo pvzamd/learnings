@@ -2236,6 +2236,143 @@
    "why": "This is one of the duties towards other stock brokers in Annexure 1.",
    "ref": "A1",
    "level": "easy"
+  },
+  {
+   "q": "To decide whether a stock broker applicant is a 'fit and proper person', the SEBI Board may consider:",
+   "options": [
+    "Integrity, reputation and character",
+    "Absence of convictions and restraint orders",
+    "Competence, including financial solvency and net worth",
+    "All of the above"
+   ],
+   "answer": 3,
+   "why": "Schedule II of the SEBI (Intermediaries) Regulations, 2008 lists integrity, reputation and character; no convictions or restraint orders; competence including financial solvency and net worth; and not being a wilful defaulter.",
+   "ref": "2.4.2.1",
+   "level": "medium"
+  },
+  {
+   "q": "Which category of member does NOT have clearing and settlement rights?",
+   "options": [
+    "Only trading member",
+    "Trading cum self-clearing member",
+    "Trading cum clearing member",
+    "Professional clearing member"
+   ],
+   "answer": 0,
+   "why": "An 'only trading member' trades for itself and its clients but must clear and settle through a trading cum clearing member or a professional clearing member. (The PCM is the opposite: clearing rights, no trading rights.)",
+   "ref": "2.4.2.1",
+   "level": "medium"
+  },
+  {
+   "q": "An FPI is an entity established or incorporated outside India that proposes to make investments in India.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "why": "True. FPIs are institutional investors, alongside DFIs, banks, insurance companies and mutual funds.",
+   "ref": "2.2",
+   "level": "easy"
+  },
+  {
+   "q": "Which of these are institutional investors? (A) Listed corporates (B) Insurance companies (C) Banks (D) Mutual funds",
+   "options": [
+    "A, B and C",
+    "B, C and D",
+    "A, B and D",
+    "A, C and D"
+   ],
+   "answer": 1,
+   "why": "Institutional investors are DFIs, banks, insurance companies, mutual funds and FPIs. Corporates, family offices and partnership firms are non-institutional investors.",
+   "ref": "2.2",
+   "level": "medium"
+  },
+  {
+   "q": "Funds in the primary market can be raised only in the domestic market, not in international markets.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "why": "False. Funds can be raised from the domestic market and from international markets, e.g. through GDRs/ADRs and foreign currency bonds.",
+   "ref": "2.3",
+   "level": "easy"
+  },
+  {
+   "q": "SEBI's regulatory jurisdiction extends over corporates in the issuance of capital and transfer of securities, and over all intermediaries and persons associated with the securities market.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "why": "True. That is the scope given in the workbook's description of the SEBI Act, 1992.",
+   "ref": "2.5.2a",
+   "level": "easy"
+  },
+  {
+   "q": "Orders of SEBI under the securities laws can be appealed before:",
+   "options": [
+    "Reserve Bank of India",
+    "Ministry of Finance",
+    "Securities Appellate Tribunal (SAT)",
+    "National Company Law Tribunal"
+   ],
+   "answer": 2,
+   "why": "SEBI's orders under the securities laws are appealable before the Securities Appellate Tribunal (SAT).",
+   "ref": "2.5.2a",
+   "level": "easy"
+  },
+  {
+   "q": "The SEBI Act and the Depositories Act are primarily administered by:",
+   "options": [
+    "Department of Economic Affairs",
+    "SEBI",
+    "Reserve Bank of India",
+    "Ministry of Corporate Affairs"
+   ],
+   "answer": 1,
+   "why": "Both are primarily administered by SEBI. Most SCRA powers sit with the DEA (exercised concurrently by SEBI).",
+   "ref": "2.5",
+   "level": "medium"
+  },
+  {
+   "q": "The Securities Contracts (Regulation) Act, 1956 gives the Central Government regulatory jurisdiction over:",
+   "options": [
+    "Stock exchanges, through recognition and continued supervision",
+    "Contracts in securities",
+    "Listing of securities on stock exchanges",
+    "All of the above"
+   ],
+   "answer": 3,
+   "why": "SCRA covers all three: stock exchanges (recognition and continued supervision), contracts in securities, and listing of securities.",
+   "ref": "2.5.2a",
+   "level": "medium"
+  },
+  {
+   "q": "Which law controls virtually all aspects of securities trading and the running of stock exchanges, and aims to prevent undesirable transactions in securities?",
+   "options": [
+    "Companies Act, 2013",
+    "Securities Contracts (Regulation) Act, 1956",
+    "Depositories Act, 1996",
+    "SEBI Act, 1992"
+   ],
+   "answer": 1,
+   "why": "The SCRA, 1956 provides direct and indirect control of securities trading and stock exchanges, and aims to prevent undesirable transactions in securities.",
+   "ref": "2.5.2a",
+   "level": "medium"
+  },
+  {
+   "q": "'An active concealment of a fact by a person having knowledge or belief of the fact' is part of the definition of 'fraud' under:",
+   "options": [
+    "Prevention of Money Laundering Act, 2002",
+    "SEBI (KYC Registration Agency) Regulations, 2011",
+    "SEBI (PFUTP) Regulations, 2003",
+    "Companies Act, 2013"
+   ],
+   "answer": 2,
+   "why": "Regulation 2(1)(c) of the SEBI (Prohibition of Fraudulent and Unfair Trade Practices) Regulations, 2003 defines 'fraud' to include active concealment of a fact.",
+   "ref": "2.5.2e",
+   "level": "hard"
   }
  ]
 }
