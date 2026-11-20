@@ -1,14 +1,9 @@
 <!doctype html>
 <!--
   Certificate page for a resume link: https://learnings-3e7.pages.dev/nism-vii/certificate/
-  Built by hand (not by build.py). The certificate files next to it are made by
-  NISM-VII/builder/certificate.py from the PDF NISM sends, with personal fields hidden.
-
-  When the final certificate arrives:
-    1. python NISM-VII/builder/certificate.py "<path to the final certificate PDF>"   (check certificate.png)
-    2. In this file, remove the <div class="notice"> block, change "Provisional certificate" in the chips
-       to "Certificate", and update the caption and the image alt text.
-    3. Commit and push. The link stays the same.
+  Built by hand (not by build.py). The certificate files next to it (nism-vii-certificate.pdf and
+  certificate.jpg) are made by NISM-VII/builder/certificate.mjs from the final certificate PDF NISM
+  issued on 20 November 2026, with the PAN and enrolment number hidden. See that script for how to rerun it.
 -->
 <html lang="en">
 <head>
@@ -65,15 +60,12 @@ h1 { font-family: var(--font-display); font-weight: 800; font-size: clamp(30px, 
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; padding: 0; list-style: none; }
 .chips li { font-family: var(--font-mono); font-size: 13px; font-weight: 600; letter-spacing: .03em; padding: 4px 12px; border-radius: 999px; background: var(--sunk); color: var(--ink-2); }
 .chips .pass { background: var(--accent); color: var(--accent-ink); }
-.chips .prov { background: var(--mark); color: var(--mark-ink); }
 .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0; margin: 0 0 24px; border-top: 1px solid var(--line); }
 .facts div { padding: 14px 0; border-bottom: 1px solid var(--line); }
 .facts div:nth-child(odd) { padding-right: 24px; }
 .facts dt { font-family: var(--font-mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .facts dd { margin: 2px 0 0; font-family: var(--font-display); font-size: 20px; font-weight: 600; overflow-wrap: anywhere; }
 .facts dd small { font-family: var(--font-body); font-size: 15px; font-weight: 400; color: var(--muted); }
-.notice { background: var(--accent-soft); border-radius: 10px; padding: 14px 18px; margin: 0 0 28px; font-size: 16px; color: var(--ink-2); }
-.notice b { color: var(--ink); }
 figure { margin: 0 0 12px; }
 figure img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); background: #fff; }
 figcaption { margin-top: 10px; font-size: 15px; color: var(--muted); }
@@ -99,7 +91,7 @@ footer { margin-top: 28px; font-size: 14px; color: var(--muted); }
   <ul class="chips">
     <li class="pass">Passed</li>
     <li>77.5%</li>
-    <li class="prov">Provisional certificate</li>
+    <li>Certificate valid until Nov 2029</li>
   </ul>
 
   <dl class="facts">
@@ -109,15 +101,13 @@ footer { margin-top: 28px; font-size: 14px; color: var(--muted); }
     <div><dt>Answers</dt><dd>82 correct, 18 incorrect <small>of 100</small></dd></div>
     <div><dt>Exam date</dt><dd>17 November 2026</dd></div>
     <div><dt>Registration number</dt><dd>NISM-202600221589</dd></div>
+    <div><dt>Certificate issued</dt><dd>20 November 2026</dd></div>
+    <div><dt>Valid until</dt><dd>16 November 2029</dd></div>
   </dl>
 
-  <div class="notice">
-    <b>Provisional certificate.</b> NISM issues it on the day of the exam, valid for 30 days (until 17 December 2026). The final certificate will replace it on this page, at the same link.
-  </div>
-
   <figure>
-    <a href="certificate.png" title="Open the image at full size"><img src="certificate.png" width="1088" height="1006" alt="NISM provisional certificate for Parvez Ahmed: NISM-Series-VII Securities Operations and Risk Management Certification Examination, 17 November 2026, 77.5 marks out of 100, result Pass."></a>
-    <figcaption>Enrollment number, PAN and home address are hidden for privacy. Everything else is as NISM issued it.</figcaption>
+    <a href="certificate.jpg" title="Open the image at full size"><img src="certificate.jpg" width="1684" height="1190" alt="NISM certificate for Parvez Ahmed: passed the NISM-Series-VII Securities Operations and Risk Management Certification Examination on 17 November 2026 with 77.5 marks out of 100. Issued in Mumbai on 20 November 2026, valid until 16 November 2029."></a>
+    <figcaption>PAN and enrolment number are hidden for privacy. Everything else is as NISM issued it.</figcaption>
   </figure>
   <a class="btn" href="nism-vii-certificate.pdf">Open the full certificate (PDF)</a>
 

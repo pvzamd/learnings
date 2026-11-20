@@ -23,7 +23,7 @@ assets/
     validate.py         checks a chapter file against SCHEMA.md
     test.mjs            headless smoke test of the built guide
     og-card.html        source for site/og.png
-    certificate.py      makes the redacted certificate PDF/PNG for site/certificate/ from NISM's PDF
+    certificate.mjs     makes the redacted certificate PDF/JPG for site/certificate/ from NISM's PDF
     certificate-og.html source for site/certificate/og.png
   private/              official workbook, private links (gitignored, never published)
 ```

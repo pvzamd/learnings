@@ -4,6 +4,9 @@ private/
 # build output (Cloudflare Pages rebuilds it on every push)
 dist/
 
+# tools installed for one-off scripts (see NISM-VII/builder/certificate.mjs)
+node_modules/
+
 # junk
 __pycache__/
 *.pyc
