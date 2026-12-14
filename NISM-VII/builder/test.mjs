@@ -95,12 +95,25 @@ globalThis.clearInterval = () => {};
 const go = h => { hash = h; handlers.whashchange(); return els["#view"].innerHTML; };
 const click = ds => handlers.click({ target: { closest: () => ({ dataset: ds, getAttribute: () => hash, textContent: "" }) }, preventDefault() {} });
 
-for (const h of ["#home", "#ch1", "#ch2", "#ch3", "#ch4", "#ch5", "#ch6", "#ch7", "#ch8", "#cards", "#cards-4", "#cards-numbers", "#numbers", "#updates", "#quiz-mistakes", "#progress"]) {
+const views = ["#home", "#ch1", "#ch2", "#ch3", "#ch4", "#ch5", "#ch6", "#ch7", "#ch8", "#cards", "#cards-4", "#cards-numbers", "#qa", "#qa-3", "#numbers", "#updates", "#quiz-mistakes", "#progress"];
+for (const h of views) {
   const v = go(h);
   assert(v && !v.includes("undefined") && !v.includes("NaN"), "view " + h + " " + ((v || "").match(/.{60}(undefined|NaN).{30}/) || [""])[0]);
 }
-out.push("all 16 views render");
-assert(els["#nav"].innerHTML.includes("All courses") && els["#nav"].innerHTML.includes("#progress"), "rail links");
+out.push("all " + views.length + " views render");
+assert(els["#nav"].innerHTML.includes("All courses") && els["#nav"].innerHTML.includes("#progress") && els["#nav"].innerHTML.includes('href="#qa"'), "rail links");
+
+// the Q&A list shows every flashcard, as text, and the Cards/List switch keeps the chapter
+const chapters = JSON.parse(data).chapters;
+const qaCount = v => (v.match(/<li data-s=/g) || []).length;
+const allCards = chapters.reduce((s, c) => s + c.flashcards.length, 0);
+let qa = go("#qa");
+assert(qaCount(qa) === allCards && qa.includes("The same " + allCards + " flashcards"), "Q&A list: " + qaCount(qa) + " of " + allCards);
+const ch3 = chapters.find(c => c.id === 3).flashcards;
+qa = go("#qa-3");
+assert(qaCount(qa) === ch3.length && qa.includes(ch3[0].a) && qa.includes('href="#cards-3"'), "Q&A list for chapter 3");
+assert(go("#cards-3").includes('href="#qa-3"') && go("#cards-numbers").includes('href="#numbers"'), "Cards/List switch links");
+out.push("Q&A list: " + allCards + " flashcards as text, Cards/List switch keeps the chapter");
 for (let i = 0; i < 40; i++) click({ act: i % 3 ? "fc-got" : "fc-again" });
 
 go("#quiz-3"); click({ act: "quiz-go", n: "10" });

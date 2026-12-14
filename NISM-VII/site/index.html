@@ -259,6 +259,20 @@ tbody tr:hover td { background: var(--sunk); }
 .fc-count { font-family: var(--font-mono); font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .kbd { font-family: var(--font-mono); font-size: 12px; color: var(--muted); margin-top: 12px; }
 .kbd kbd { font-family: var(--font-mono); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 0 5px; background: var(--surface); }
+/* Cards / List switch, and the list view (the same flashcards as plain question-and-answer text) */
+.viewrow { display: flex; align-items: center; gap: 10px; margin: 18px 0 0; font-family: var(--font-mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.viewtog { display: inline-flex; gap: 2px; padding: 3px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); }
+.viewtog a { padding: 5px 14px; border-radius: 999px; font-family: var(--font-display); font-size: 14px; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--ink-2); text-decoration: none; }
+.viewtog a:hover { color: var(--ink); }
+.viewtog a.on { background: var(--accent); color: var(--accent-ink); }
+.qagroup { margin-bottom: 32px; }
+.qagroup h3 a { color: inherit; text-decoration: none; }
+.qagroup h3 .no { font-family: var(--font-mono); color: var(--accent); font-size: 15px; margin-right: 8px; }
+.qa { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.qa li { display: grid; grid-template-columns: 2.4rem minmax(0, 1fr); column-gap: 10px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.qa .n { grid-row: span 2; font-family: var(--font-mono); font-size: 12px; color: var(--muted); padding-top: 4px; font-variant-numeric: tabular-nums; }
+.qa .q { font-family: var(--font-display); font-weight: 650; font-size: 18px; line-height: 1.35; letter-spacing: -0.005em; }
+.qa .a { margin-top: 4px; color: var(--ink-2); font-size: 17px; line-height: 1.5; }
 
 /* ---------- quiz ---------- */
 .qcard { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 24px 26px; }
@@ -811,6 +825,7 @@ tbody tr:hover td { background: var(--sunk); }
     });
     h += '<div class="grp">Revise</div>';
     h += '<a href="#cards" data-r="cards"><span class="no">&#9635;</span><span class="t">Flashcards</span><span class="meta"></span></a>';
+    h += '<a href="#qa" data-r="qa"><span class="no">&#8801;</span><span class="t">Flashcards as Q&amp;A</span><span class="meta"></span></a>';
     h += '<a href="#numbers" data-r="numbers"><span class="no">#</span><span class="t">Numbers cheat sheet</span><span class="meta"></span></a>';
     h += '<a href="#updates" data-r="updates"><span class="no">&#9733;</span><span class="t">Updated in July 2026</span><span class="meta"></span></a>';
     h += '<div class="grp">Test yourself</div>';
@@ -835,6 +850,7 @@ tbody tr:hover td { background: var(--sunk); }
     let m;
     if ((m = h.match(/^ch(\d)$/)) && byId[+m[1]]) return { view: "ch", arg: +m[1] };
     if ((m = h.match(/^cards(?:-(\w+))?$/))) return { view: "cards", arg: m[1] || "all" };
+    if ((m = h.match(/^qa(?:-(\d))?$/))) return { view: "qa", arg: m[1] && byId[+m[1]] ? m[1] : "all" };
     if ((m = h.match(/^quiz-(\w+)$/))) return { view: "quiz", arg: /^\d$/.test(m[1]) ? +m[1] : m[1] };
     if ((m = h.match(/^sync-(.+)$/))) return { view: "sync", arg: m[1] };
     if (["numbers", "mock", "updates", "home", "progress"].includes(h)) return { view: h };
@@ -847,6 +863,7 @@ tbody tr:hover td { background: var(--sunk); }
     clearInterval(timerHandle);
     if (r.view === "ch") v.innerHTML = viewChapter(r.arg);
     else if (r.view === "cards") v.innerHTML = viewCards(r.arg);
+    else if (r.view === "qa") v.innerHTML = viewQA(r.arg);
     else if (r.view === "quiz") v.innerHTML = viewQuiz(r.arg);
     else if (r.view === "numbers") v.innerHTML = viewNumbers();
     else if (r.view === "updates") v.innerHTML = viewUpdates();
@@ -931,8 +948,35 @@ tbody tr:hover td { background: var(--sunk); }
       CH.map(c => '<a class="chip' + (String(key) === String(c.id) ? " on" : "") + '" href="#cards-' + c.id + '">Ch ' + c.id + "</a>").join("") +
       '<a class="chip' + (key === "numbers" ? " on" : "") + '" href="#cards-numbers">Numbers only</a>';
     return '<div class="page"><div class="eyebrow">Revise</div><h1>Flashcards</h1><p class="lead">Say the answer out loud before you flip. Cards you miss come back at the end of the pile.</p>' +
+      viewSwitch("cards", key) +
       '<div class="chips">' + chips + '</div><div id="fcwrap"></div>' +
       '<p class="kbd"><kbd>Space</kbd> flip &nbsp; <kbd>&rarr;</kbd> got it &nbsp; <kbd>&larr;</kbd> again</p></div>';
+  }
+  // Cards / List switch shared by the flashcard deck and the Q&A list; keeps the chosen chapter.
+  // The "Numbers only" deck has no Q&A list of its own: its list view is the numbers cheat sheet.
+  function viewSwitch(on, key) {
+    const cardsHref = key === "all" ? "#cards" : "#cards-" + key;
+    const listHref = key === "numbers" ? "#numbers" : byId[+key] ? "#qa-" + key : "#qa";
+    return '<div class="viewrow"><span>View</span><nav class="viewtog" aria-label="Flashcard view">' +
+      '<a href="' + cardsHref + '"' + (on === "cards" ? ' class="on" aria-current="page"' : "") + ">Cards</a>" +
+      '<a href="' + listHref + '"' + (on === "qa" ? ' class="on" aria-current="page"' : "") + ">List</a></nav></div>";
+  }
+
+  /* ---------- flashcards as a Q&A list ---------- */
+  function viewQA(key) {
+    const chs = key === "all" ? CH : [byId[+key]];
+    const total = chs.reduce((s, c) => s + c.flashcards.length, 0);
+    const chips = '<a class="chip' + (key === "all" ? " on" : "") + '" href="#qa">All chapters</a>' +
+      CH.map(c => '<a class="chip' + (key === String(c.id) ? " on" : "") + '" href="#qa-' + c.id + '">Ch ' + c.id + "</a>").join("");
+    return '<div class="page"><div class="eyebrow">Revise</div><h1>Flashcards as Q&amp;A</h1><p class="lead">The same ' + total + " flashcards" + (key === "all" ? "" : " from Chapter " + key) +
+      ', written out as questions and answers. Read straight down, or cover the answers and test yourself.</p>' +
+      viewSwitch("qa", key) +
+      '<div class="chips">' + chips + "</div>" +
+      '<input class="search" id="qasearch" type="search" placeholder="Filter, e.g. KYC, novation, contract note" aria-label="Filter questions and answers">' +
+      chs.map(c => '<section class="qagroup" data-g="' + c.id + '"><h3><a href="#ch' + c.id + '"><span class="no">' + c.id + "</span>" + c.title + '</a></h3><ol class="qa">' +
+        c.flashcards.map((f, i) => '<li data-s="' + esc(strip(f.q + " " + f.a).toLowerCase()) + '"><span class="n">' + c.id + "." + (i + 1) + '</span><div class="q">' + f.q + '</div><div class="a">' + f.a + "</div></li>").join("") +
+        "</ol></section>").join("") +
+      '<div class="empty" id="noqa" hidden>Nothing matches that filter.</div></div>';
   }
   function drawCard() {
     const w = $("#fcwrap"); if (!w || !deck) return;
@@ -1126,14 +1170,15 @@ tbody tr:hover td { background: var(--sunk); }
       CH.map(c => '<section class="numgroup" data-g="' + c.id + '"><h3><a href="#ch' + c.id + '"><span class="no">' + c.id + "</span>" + c.title + "</a></h3>" + numbersTable(c.numbers, true) + "</section>").join("") +
       '<div class="empty" id="nonum" hidden>Nothing matches that filter.</div></div>';
   }
-  function filterNumbers(term) {
+  // Filters the numbers cheat sheet (rows "tbody tr") or the Q&A list (rows "li") by their data-s text.
+  function filterRows(term, groupSel, rowSel, emptySel) {
     term = term.trim().toLowerCase(); let any = false;
-    document.querySelectorAll(".numgroup").forEach(g => {
+    document.querySelectorAll(groupSel).forEach(g => {
       let vis = 0;
-      g.querySelectorAll("tbody tr").forEach(tr => { const ok = !term || tr.dataset.s.includes(term); tr.hidden = !ok; if (ok) vis++; });
+      g.querySelectorAll(rowSel).forEach(tr => { const ok = !term || tr.dataset.s.includes(term); tr.hidden = !ok; if (ok) vis++; });
       g.hidden = vis === 0; if (vis) any = true;
     });
-    $("#nonum").hidden = any;
+    $(emptySel).hidden = any;
   }
 
   /* ---------- updates ---------- */
@@ -1196,7 +1241,10 @@ tbody tr:hover td { background: var(--sunk); }
     if (t.dataset.plan != null) { S.plan[t.dataset.plan] = t.checked; save("plan"); t.closest("li").classList.toggle("done", t.checked); }
     if (t.dataset.read != null) { S.read[t.dataset.read] = t.checked; save("read"); renderNav(); }
   });
-  document.addEventListener("input", e => { if (e.target.id === "numsearch") filterNumbers(e.target.value); });
+  document.addEventListener("input", e => {
+    if (e.target.id === "numsearch") filterRows(e.target.value, ".numgroup", "tbody tr", "#nonum");
+    else if (e.target.id === "qasearch") filterRows(e.target.value, ".qagroup", ".qa li", "#noqa");
+  });
   document.addEventListener("keydown", e => {
     if (e.target.id === "syncinput" && e.key === "Enter") { e.preventDefault(); checkSyncInput(); return; }
     if (e.target.matches("input, textarea") || e.metaKey || e.ctrlKey || e.altKey) return;
